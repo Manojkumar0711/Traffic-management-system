@@ -1,0 +1,53 @@
+.camera-selector{
+
+    margin-top:20px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+
+}
+
+.camera-selector h2{
+
+    margin-bottom:20px;
+
+}
+
+.camera-btn{
+
+    margin-right:10px;
+
+    margin-bottom:10px;
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#ddd;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.camera-btn:hover{
+
+    background:#bbb;
+
+}
+
+.camera-btn.active{
+
+    background:#1976d2;
+
+    color:white;
+
+}

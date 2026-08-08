@@ -1,0 +1,41 @@
+.vehicle-search{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+    margin-top:20px;
+
+}
+
+.vehicle-search input{
+
+    width:250px;
+
+    padding:8px;
+
+    margin-right:10px;
+
+}
+
+.vehicle-search button{
+
+    padding:8px 15px;
+
+    cursor:pointer;
+
+}
+
+.vehicle-card{
+
+    margin-top:20px;
+
+    border:1px solid #ddd;
+
+    padding:15px;
+
+    border-radius:8px;
+
+}
