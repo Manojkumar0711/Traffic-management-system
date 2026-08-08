@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+.env.*
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# Node / React
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+frontend/.pnp
+frontend/.pnp.js
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large media and model files
+*.pt
+*.pth
+*.onnx
+*.bin
+*.h5
+*.weights
+videos/
+*.mp4
+*.avi
+*.mov
+
+# Local uploads / runtime
+uploads/
+media/
